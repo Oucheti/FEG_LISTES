@@ -1,0 +1,29 @@
+# Cache Python
+__pycache__/
+_pycache/
+*.py[cod]
+
+# Environnement virtuel
+venvV2/
+
+# Build PyInstaller
+/build/
+/dist/
+
+# Fichiers exportés par l'application
+/exports/
+
+# Bases de données locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets et journaux
+.env
+*.log
+
+# IDE et système
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
